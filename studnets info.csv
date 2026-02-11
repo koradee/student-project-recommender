@@ -1,0 +1,301 @@
+Student_ID,Primary_Skill,Secondary_Skill,Domain_Interest,Experience_Level,CGPA,Projects_Completed,Preferred_Tool,Weekly_Learning_Hours,Recommended_Project
+S0001,JavaScript,Cloud,Cybersecurity,Beginner,7.11,4,Eclipse,7,Online Quiz System
+S0002,C++,Data Analysis,Cybersecurity,Beginner,9.59,4,Jupyter,22,Chat Application
+S0003,C++,Machine Learning,Web,Beginner,8.65,1,PyCharm,8,Sentiment Analysis Tool
+S0004,Java,Web Development,Mobile Apps,Beginner,8.07,0,Eclipse,18,Portfolio Website
+S0005,SQL,NLP,Cybersecurity,Intermediate,6.17,0,Android Studio,10,Sentiment Analysis Tool
+S0006,Python,Data Analysis,AI,Beginner,6.17,3,Eclipse,19,Sentiment Analysis Tool
+S0007,Python,Cloud,Mobile Apps,Intermediate,5.75,5,Jupyter,17,Chat Application
+S0008,SQL,Mobile Dev,Cybersecurity,Intermediate,9.22,5,Eclipse,21,Chat Application
+S0009,R,NLP,Web,Advanced,8.08,1,PyCharm,6,Portfolio Website
+S0010,Python,Data Analysis,AI,Intermediate,8.54,1,VS Code,23,Online Quiz System
+S0011,JavaScript,Data Analysis,Data Science,Intermediate,5.59,1,VS Code,20,Face Recognition App
+S0012,R,Data Analysis,Mobile Apps,Beginner,9.67,0,VS Code,8,Fake Review Detector
+S0013,Python,Web Development,Mobile Apps,Intermediate,9.08,5,Jupyter,16,Weather Prediction System
+S0014,Java,Mobile Dev,AI,Advanced,6.41,7,Jupyter,14,Movie Recommendation System
+S0015,Java,Mobile Dev,Cybersecurity,Intermediate,6.28,7,VS Code,10,Portfolio Website
+S0016,JavaScript,Mobile Dev,Web,Intermediate,6.29,1,Android Studio,19,Chat Application
+S0017,SQL,Web Development,Data Science,Advanced,6.81,5,Android Studio,8,Chat Application
+S0018,R,Mobile Dev,AI,Intermediate,7.76,7,Eclipse,25,Stock Price Predictor
+S0019,SQL,Web Development,Data Science,Advanced,7.36,1,Jupyter,19,Portfolio Website
+S0020,Python,Mobile Dev,Software Development,Beginner,6.75,2,PyCharm,9,Online Quiz System
+S0021,Python,Mobile Dev,Mobile Apps,Advanced,8.13,3,IntelliJ,22,Movie Recommendation System
+S0022,R,Cloud,Data Science,Beginner,6.1,2,Android Studio,11,Sentiment Analysis Tool
+S0023,SQL,Data Analysis,Cybersecurity,Beginner,6.76,7,VS Code,11,Fake Review Detector
+S0024,JavaScript,Web Development,Cybersecurity,Advanced,7.08,0,IntelliJ,21,Expense Tracker
+S0025,C++,Cloud,Cybersecurity,Beginner,7.46,2,Android Studio,17,Weather Prediction System
+S0026,JavaScript,Data Analysis,Web,Advanced,8.88,4,PyCharm,8,Expense Tracker
+S0027,Java,Mobile Dev,Mobile Apps,Advanced,6.36,0,IntelliJ,19,Sentiment Analysis Tool
+S0028,R,Cloud,Software Development,Beginner,7.71,8,Android Studio,13,Movie Recommendation System
+S0029,R,NLP,Cybersecurity,Advanced,8.05,1,PyCharm,16,Chat Application
+S0030,Java,Cloud,Software Development,Beginner,5.7,8,Jupyter,6,Portfolio Website
+S0031,Java,Cloud,Data Science,Advanced,8.11,3,Eclipse,22,Chat Application
+S0032,R,NLP,AI,Beginner,6.23,7,IntelliJ,22,Fake Review Detector
+S0033,Java,Machine Learning,Mobile Apps,Beginner,5.78,2,PyCharm,15,Face Recognition App
+S0034,JavaScript,Mobile Dev,Cybersecurity,Beginner,9.58,5,Android Studio,25,Portfolio Website
+S0035,JavaScript,Web Development,Data Science,Advanced,9.65,4,IntelliJ,24,Chat Application
+S0036,C++,Mobile Dev,Software Development,Advanced,8.98,5,IntelliJ,24,Expense Tracker
+S0037,JavaScript,Data Analysis,Mobile Apps,Intermediate,6.81,1,Jupyter,5,Online Quiz System
+S0038,Java,Mobile Dev,Mobile Apps,Beginner,5.92,4,Eclipse,15,Weather Prediction System
+S0039,JavaScript,Mobile Dev,AI,Beginner,8.44,5,Eclipse,25,Movie Recommendation System
+S0040,Python,Data Analysis,Software Development,Advanced,7.39,3,Eclipse,21,Face Recognition App
+S0041,SQL,NLP,Mobile Apps,Intermediate,6.02,0,PyCharm,23,Online Quiz System
+S0042,Python,Web Development,Web,Advanced,7.63,2,VS Code,6,Fake Review Detector
+S0043,SQL,Machine Learning,Web,Beginner,5.65,7,Eclipse,7,Portfolio Website
+S0044,SQL,Machine Learning,AI,Advanced,9.41,2,Android Studio,25,Fake Review Detector
+S0045,C++,Cloud,Cybersecurity,Advanced,6.61,0,Eclipse,5,Chat Application
+S0046,R,Data Analysis,Cybersecurity,Intermediate,8.35,2,VS Code,15,Chat Application
+S0047,Java,Data Analysis,AI,Intermediate,6.84,7,Jupyter,14,Face Recognition App
+S0048,SQL,NLP,AI,Beginner,7.74,2,Android Studio,14,Stock Price Predictor
+S0049,R,Machine Learning,Software Development,Advanced,7.85,3,PyCharm,23,Expense Tracker
+S0050,JavaScript,Cloud,Software Development,Advanced,6.29,4,Eclipse,8,Fake Review Detector
+S0051,C++,NLP,Mobile Apps,Advanced,9.67,5,Android Studio,25,Expense Tracker
+S0052,R,NLP,Data Science,Intermediate,8.83,3,IntelliJ,15,Stock Price Predictor
+S0053,R,NLP,Web,Advanced,9.54,8,Android Studio,5,Chat Application
+S0054,C++,Machine Learning,Cybersecurity,Advanced,9.35,2,IntelliJ,18,Online Quiz System
+S0055,JavaScript,Machine Learning,Cybersecurity,Intermediate,8.07,1,VS Code,17,Chat Application
+S0056,SQL,Machine Learning,Software Development,Advanced,9.46,0,Jupyter,9,Fake Review Detector
+S0057,Python,Web Development,Software Development,Advanced,5.88,8,Jupyter,9,Online Quiz System
+S0058,JavaScript,Machine Learning,Web,Advanced,6.34,4,PyCharm,13,Online Quiz System
+S0059,R,Web Development,Data Science,Advanced,5.69,2,Android Studio,16,Chat Application
+S0060,Python,Mobile Dev,Cybersecurity,Beginner,6.9,8,VS Code,10,Face Recognition App
+S0061,SQL,NLP,Software Development,Beginner,7.17,0,Jupyter,18,Expense Tracker
+S0062,Java,Cloud,Web,Advanced,6.67,2,IntelliJ,21,Face Recognition App
+S0063,Python,Data Analysis,Cybersecurity,Intermediate,9.06,7,IntelliJ,16,Stock Price Predictor
+S0064,R,Data Analysis,AI,Intermediate,7.03,1,IntelliJ,7,Fake Review Detector
+S0065,Java,Mobile Dev,Web,Intermediate,6.71,7,Android Studio,17,Face Recognition App
+S0066,Python,NLP,Data Science,Advanced,7.83,7,Android Studio,11,Online Quiz System
+S0067,R,NLP,Mobile Apps,Intermediate,6.11,4,Android Studio,7,Expense Tracker
+S0068,Java,Machine Learning,AI,Advanced,8.95,7,IntelliJ,15,Portfolio Website
+S0069,R,Data Analysis,Web,Intermediate,5.82,8,VS Code,21,Online Quiz System
+S0070,Python,Mobile Dev,Software Development,Advanced,9.74,2,Jupyter,18,Fake Review Detector
+S0071,C++,NLP,Web,Intermediate,8.82,1,Eclipse,10,Sentiment Analysis Tool
+S0072,Python,NLP,Mobile Apps,Beginner,6.35,4,VS Code,17,Chat Application
+S0073,R,Data Analysis,Data Science,Advanced,5.52,6,PyCharm,14,Fake Review Detector
+S0074,R,Mobile Dev,Cybersecurity,Intermediate,9.01,5,VS Code,14,Face Recognition App
+S0075,R,NLP,Data Science,Intermediate,8.54,7,Android Studio,8,Online Quiz System
+S0076,SQL,NLP,Software Development,Intermediate,8.63,7,Android Studio,6,Weather Prediction System
+S0077,R,Cloud,Web,Advanced,8.82,1,Eclipse,18,Sentiment Analysis Tool
+S0078,Python,Cloud,Mobile Apps,Beginner,5.82,5,Eclipse,5,Online Quiz System
+S0079,JavaScript,Cloud,Data Science,Intermediate,7.04,6,Android Studio,7,Fake Review Detector
+S0080,JavaScript,Machine Learning,AI,Beginner,6.0,1,VS Code,14,Expense Tracker
+S0081,Python,Cloud,Data Science,Intermediate,9.21,2,Jupyter,10,Fake Review Detector
+S0082,C++,NLP,AI,Advanced,8.18,2,VS Code,14,Movie Recommendation System
+S0083,Python,Web Development,Cybersecurity,Intermediate,6.92,1,PyCharm,10,Stock Price Predictor
+S0084,C++,NLP,Data Science,Intermediate,5.77,8,Jupyter,25,Portfolio Website
+S0085,JavaScript,Mobile Dev,Web,Intermediate,6.84,8,Android Studio,17,Weather Prediction System
+S0086,R,Web Development,AI,Intermediate,6.9,7,Jupyter,18,Face Recognition App
+S0087,C++,Data Analysis,Data Science,Advanced,8.64,8,IntelliJ,6,Stock Price Predictor
+S0088,C++,Data Analysis,Software Development,Beginner,8.24,4,Android Studio,13,Expense Tracker
+S0089,Python,Cloud,Software Development,Beginner,9.32,2,Eclipse,12,Chat Application
+S0090,C++,Web Development,Web,Beginner,7.53,5,Android Studio,12,Chat Application
+S0091,C++,Mobile Dev,Cybersecurity,Advanced,6.01,0,VS Code,16,Fake Review Detector
+S0092,SQL,Data Analysis,Data Science,Advanced,8.57,7,VS Code,11,Expense Tracker
+S0093,R,Machine Learning,Mobile Apps,Advanced,8.77,7,VS Code,12,Fake Review Detector
+S0094,R,Data Analysis,Data Science,Beginner,7.91,2,Jupyter,13,Fake Review Detector
+S0095,JavaScript,Cloud,Data Science,Beginner,8.82,3,Eclipse,15,Fake Review Detector
+S0096,C++,NLP,Cybersecurity,Advanced,7.62,3,VS Code,20,Online Quiz System
+S0097,C++,Web Development,Web,Advanced,7.75,5,VS Code,10,Online Quiz System
+S0098,Python,NLP,Data Science,Intermediate,7.34,8,Jupyter,8,Weather Prediction System
+S0099,JavaScript,Web Development,AI,Beginner,5.61,2,Eclipse,16,Face Recognition App
+S0100,SQL,Machine Learning,Web,Intermediate,5.96,8,Android Studio,16,Stock Price Predictor
+S0101,R,Data Analysis,Cybersecurity,Intermediate,5.64,0,VS Code,9,Online Quiz System
+S0102,Java,Mobile Dev,AI,Advanced,8.24,1,IntelliJ,21,Online Quiz System
+S0103,Java,Machine Learning,Software Development,Beginner,6.85,6,Android Studio,6,Expense Tracker
+S0104,R,Mobile Dev,Software Development,Advanced,7.69,2,PyCharm,24,Sentiment Analysis Tool
+S0105,Java,NLP,AI,Beginner,9.4,4,Eclipse,25,Portfolio Website
+S0106,Python,NLP,Mobile Apps,Beginner,6.57,7,PyCharm,11,Face Recognition App
+S0107,JavaScript,Cloud,Software Development,Advanced,7.26,1,Android Studio,7,Expense Tracker
+S0108,R,Web Development,AI,Advanced,8.75,2,Eclipse,5,Weather Prediction System
+S0109,Python,Cloud,Web,Intermediate,6.48,6,VS Code,20,Online Quiz System
+S0110,SQL,Data Analysis,Web,Advanced,5.83,6,PyCharm,10,Weather Prediction System
+S0111,Python,Mobile Dev,Web,Advanced,6.75,5,Jupyter,24,Sentiment Analysis Tool
+S0112,Python,NLP,AI,Intermediate,6.19,1,Jupyter,5,Expense Tracker
+S0113,C++,Web Development,Web,Intermediate,9.5,5,IntelliJ,18,Sentiment Analysis Tool
+S0114,JavaScript,Web Development,Data Science,Beginner,8.97,3,IntelliJ,13,Stock Price Predictor
+S0115,Java,Machine Learning,Web,Beginner,8.22,0,Jupyter,13,Face Recognition App
+S0116,Python,Data Analysis,Mobile Apps,Advanced,9.25,5,Eclipse,9,Stock Price Predictor
+S0117,JavaScript,Web Development,AI,Intermediate,8.96,2,PyCharm,5,Weather Prediction System
+S0118,JavaScript,Machine Learning,Software Development,Intermediate,6.3,0,Jupyter,9,Movie Recommendation System
+S0119,Python,Data Analysis,Web,Advanced,9.34,7,Jupyter,23,Expense Tracker
+S0120,SQL,Cloud,Data Science,Advanced,7.82,4,PyCharm,17,Weather Prediction System
+S0121,JavaScript,Machine Learning,AI,Beginner,8.97,1,Android Studio,14,Face Recognition App
+S0122,R,NLP,Software Development,Beginner,9.35,8,VS Code,17,Online Quiz System
+S0123,R,NLP,Software Development,Beginner,6.87,5,IntelliJ,17,Movie Recommendation System
+S0124,Python,Machine Learning,Cybersecurity,Beginner,5.97,6,VS Code,9,Face Recognition App
+S0125,SQL,Mobile Dev,Cybersecurity,Beginner,6.48,0,Jupyter,8,Chat Application
+S0126,Python,Data Analysis,AI,Beginner,7.34,0,IntelliJ,22,Expense Tracker
+S0127,SQL,NLP,Web,Advanced,9.02,3,Jupyter,7,Movie Recommendation System
+S0128,R,NLP,Software Development,Beginner,9.2,2,PyCharm,15,Weather Prediction System
+S0129,SQL,Cloud,Data Science,Beginner,5.53,8,IntelliJ,10,Fake Review Detector
+S0130,C++,Machine Learning,Cybersecurity,Intermediate,7.7,8,VS Code,16,Face Recognition App
+S0131,Java,Mobile Dev,Mobile Apps,Intermediate,7.29,4,VS Code,15,Fake Review Detector
+S0132,SQL,Data Analysis,AI,Advanced,6.46,7,IntelliJ,20,Expense Tracker
+S0133,JavaScript,Web Development,AI,Advanced,6.02,8,PyCharm,23,Portfolio Website
+S0134,Java,Mobile Dev,Software Development,Intermediate,6.95,6,Jupyter,8,Online Quiz System
+S0135,Python,Machine Learning,Software Development,Intermediate,9.55,0,Eclipse,16,Movie Recommendation System
+S0136,Java,Cloud,AI,Advanced,6.89,0,VS Code,9,Weather Prediction System
+S0137,C++,Cloud,Web,Intermediate,7.73,6,Android Studio,15,Stock Price Predictor
+S0138,R,Cloud,Data Science,Beginner,8.52,3,PyCharm,22,Fake Review Detector
+S0139,Java,Data Analysis,Data Science,Beginner,7.06,4,Eclipse,12,Movie Recommendation System
+S0140,R,Cloud,AI,Intermediate,9.68,5,Android Studio,25,Face Recognition App
+S0141,JavaScript,NLP,AI,Advanced,9.64,1,VS Code,5,Movie Recommendation System
+S0142,SQL,Web Development,AI,Advanced,6.58,0,IntelliJ,14,Sentiment Analysis Tool
+S0143,Java,Mobile Dev,Web,Intermediate,7.64,5,VS Code,20,Expense Tracker
+S0144,JavaScript,NLP,Data Science,Advanced,6.79,2,Jupyter,10,Movie Recommendation System
+S0145,Python,Data Analysis,Data Science,Intermediate,6.72,8,Jupyter,25,Expense Tracker
+S0146,JavaScript,Machine Learning,Mobile Apps,Advanced,5.66,3,IntelliJ,8,Movie Recommendation System
+S0147,SQL,Data Analysis,Mobile Apps,Advanced,8.12,6,IntelliJ,8,Online Quiz System
+S0148,Python,Data Analysis,Web,Intermediate,7.66,8,Jupyter,25,Portfolio Website
+S0149,Python,Mobile Dev,AI,Beginner,5.72,8,PyCharm,10,Chat Application
+S0150,Python,NLP,Web,Intermediate,6.7,0,PyCharm,5,Sentiment Analysis Tool
+S0151,SQL,Mobile Dev,Cybersecurity,Beginner,9.41,4,Jupyter,5,Expense Tracker
+S0152,SQL,NLP,Software Development,Intermediate,6.53,7,VS Code,6,Fake Review Detector
+S0153,R,Cloud,Cybersecurity,Intermediate,6.12,8,PyCharm,18,Movie Recommendation System
+S0154,Python,Mobile Dev,Web,Intermediate,7.6,7,Android Studio,12,Portfolio Website
+S0155,Java,Cloud,Web,Beginner,9.74,2,VS Code,6,Online Quiz System
+S0156,JavaScript,Machine Learning,AI,Intermediate,6.54,4,Jupyter,8,Fake Review Detector
+S0157,C++,Cloud,Mobile Apps,Beginner,8.39,3,Eclipse,23,Fake Review Detector
+S0158,Python,Machine Learning,AI,Advanced,8.77,3,PyCharm,10,Sentiment Analysis Tool
+S0159,Python,NLP,Mobile Apps,Advanced,6.52,5,PyCharm,9,Face Recognition App
+S0160,Python,Machine Learning,Data Science,Beginner,8.63,1,VS Code,11,Expense Tracker
+S0161,JavaScript,Machine Learning,Cybersecurity,Intermediate,7.08,0,Android Studio,17,Online Quiz System
+S0162,R,Mobile Dev,Software Development,Beginner,8.22,0,Jupyter,9,Portfolio Website
+S0163,SQL,NLP,Software Development,Beginner,8.22,5,VS Code,23,Expense Tracker
+S0164,JavaScript,Web Development,Cybersecurity,Advanced,7.8,0,Android Studio,7,Online Quiz System
+S0165,JavaScript,Machine Learning,Cybersecurity,Advanced,5.89,2,VS Code,9,Movie Recommendation System
+S0166,SQL,Data Analysis,Software Development,Advanced,9.09,7,IntelliJ,14,Expense Tracker
+S0167,C++,NLP,Software Development,Advanced,6.88,7,PyCharm,24,Stock Price Predictor
+S0168,Python,Web Development,Cybersecurity,Advanced,6.3,8,Android Studio,22,Portfolio Website
+S0169,Python,NLP,AI,Advanced,5.68,4,Eclipse,6,Online Quiz System
+S0170,SQL,Machine Learning,Web,Advanced,8.04,1,Android Studio,6,Fake Review Detector
+S0171,C++,Cloud,Mobile Apps,Advanced,8.41,5,IntelliJ,18,Chat Application
+S0172,JavaScript,Cloud,Mobile Apps,Advanced,5.57,0,IntelliJ,13,Sentiment Analysis Tool
+S0173,JavaScript,NLP,Cybersecurity,Advanced,7.7,7,PyCharm,7,Face Recognition App
+S0174,C++,Machine Learning,AI,Intermediate,6.47,3,Android Studio,12,Chat Application
+S0175,JavaScript,Data Analysis,Software Development,Intermediate,8.27,1,VS Code,9,Expense Tracker
+S0176,R,Machine Learning,Software Development,Intermediate,6.25,7,VS Code,8,Fake Review Detector
+S0177,JavaScript,Data Analysis,Software Development,Beginner,8.47,2,IntelliJ,22,Face Recognition App
+S0178,Java,Cloud,Data Science,Intermediate,7.16,1,Jupyter,24,Sentiment Analysis Tool
+S0179,Python,NLP,Mobile Apps,Advanced,9.53,5,PyCharm,18,Chat Application
+S0180,C++,Machine Learning,AI,Beginner,6.09,6,IntelliJ,13,Expense Tracker
+S0181,C++,Machine Learning,AI,Intermediate,6.97,3,IntelliJ,14,Sentiment Analysis Tool
+S0182,R,Data Analysis,Web,Advanced,5.99,0,Jupyter,9,Movie Recommendation System
+S0183,R,Data Analysis,Software Development,Advanced,9.48,6,VS Code,22,Sentiment Analysis Tool
+S0184,Python,NLP,Data Science,Beginner,9.27,6,Jupyter,18,Sentiment Analysis Tool
+S0185,Python,Cloud,Software Development,Intermediate,6.61,2,IntelliJ,15,Chat Application
+S0186,JavaScript,Data Analysis,Software Development,Advanced,8.34,0,Jupyter,6,Face Recognition App
+S0187,Java,Cloud,Cybersecurity,Intermediate,9.01,7,PyCharm,24,Sentiment Analysis Tool
+S0188,Java,Data Analysis,Mobile Apps,Beginner,7.89,3,Android Studio,15,Chat Application
+S0189,Java,NLP,Mobile Apps,Intermediate,7.78,2,Android Studio,22,Fake Review Detector
+S0190,C++,Machine Learning,Data Science,Intermediate,6.54,7,IntelliJ,10,Online Quiz System
+S0191,R,Data Analysis,Software Development,Beginner,5.9,1,Android Studio,8,Sentiment Analysis Tool
+S0192,SQL,NLP,Cybersecurity,Beginner,9.36,2,PyCharm,12,Fake Review Detector
+S0193,R,Data Analysis,AI,Advanced,9.37,1,IntelliJ,9,Online Quiz System
+S0194,Python,Cloud,Software Development,Beginner,8.22,5,PyCharm,6,Stock Price Predictor
+S0195,Java,NLP,Web,Advanced,6.96,1,Eclipse,15,Face Recognition App
+S0196,Python,Data Analysis,AI,Intermediate,7.0,1,Eclipse,19,Portfolio Website
+S0197,JavaScript,Cloud,Data Science,Advanced,8.62,3,Eclipse,13,Online Quiz System
+S0198,C++,Data Analysis,AI,Advanced,9.36,6,Android Studio,17,Stock Price Predictor
+S0199,JavaScript,Web Development,Mobile Apps,Beginner,9.31,2,VS Code,25,Fake Review Detector
+S0200,R,Web Development,AI,Advanced,8.85,4,Android Studio,8,Fake Review Detector
+S0201,Java,Data Analysis,Software Development,Advanced,8.26,8,Android Studio,21,Online Quiz System
+S0202,JavaScript,Data Analysis,Data Science,Advanced,5.86,4,Jupyter,10,Weather Prediction System
+S0203,JavaScript,NLP,Software Development,Beginner,6.2,3,PyCharm,11,Movie Recommendation System
+S0204,Python,Machine Learning,Data Science,Intermediate,9.36,7,Android Studio,16,Sentiment Analysis Tool
+S0205,R,Mobile Dev,Web,Beginner,8.11,8,Eclipse,16,Face Recognition App
+S0206,Java,Data Analysis,AI,Intermediate,5.54,3,IntelliJ,22,Weather Prediction System
+S0207,Python,Web Development,Software Development,Intermediate,5.94,3,VS Code,22,Weather Prediction System
+S0208,Java,Web Development,Mobile Apps,Advanced,8.35,1,Eclipse,18,Portfolio Website
+S0209,SQL,Machine Learning,Mobile Apps,Advanced,5.52,5,Eclipse,7,Expense Tracker
+S0210,JavaScript,Mobile Dev,Cybersecurity,Intermediate,6.19,5,IntelliJ,16,Fake Review Detector
+S0211,JavaScript,Machine Learning,Mobile Apps,Advanced,7.86,5,PyCharm,6,Sentiment Analysis Tool
+S0212,Python,Data Analysis,Software Development,Advanced,8.48,7,IntelliJ,14,Stock Price Predictor
+S0213,R,NLP,Cybersecurity,Beginner,8.3,3,PyCharm,17,Weather Prediction System
+S0214,R,Machine Learning,Web,Beginner,6.46,5,Jupyter,10,Chat Application
+S0215,R,Mobile Dev,Web,Advanced,8.56,2,Jupyter,21,Fake Review Detector
+S0216,Python,Mobile Dev,Data Science,Beginner,6.52,7,IntelliJ,11,Stock Price Predictor
+S0217,Python,Data Analysis,Data Science,Beginner,6.9,8,Android Studio,21,Portfolio Website
+S0218,Java,Mobile Dev,Mobile Apps,Intermediate,8.71,5,IntelliJ,24,Fake Review Detector
+S0219,C++,Web Development,Cybersecurity,Advanced,8.29,0,IntelliJ,17,Chat Application
+S0220,SQL,Cloud,Data Science,Advanced,9.15,6,Jupyter,23,Stock Price Predictor
+S0221,R,Machine Learning,AI,Advanced,8.33,0,Jupyter,25,Portfolio Website
+S0222,SQL,NLP,Cybersecurity,Intermediate,7.94,0,Android Studio,10,Fake Review Detector
+S0223,R,Machine Learning,Software Development,Advanced,5.9,2,IntelliJ,20,Fake Review Detector
+S0224,Java,Cloud,Mobile Apps,Advanced,7.08,4,Eclipse,14,Expense Tracker
+S0225,C++,NLP,Software Development,Intermediate,6.64,8,Jupyter,21,Portfolio Website
+S0226,Java,Data Analysis,Software Development,Advanced,6.55,3,Android Studio,20,Fake Review Detector
+S0227,SQL,Machine Learning,AI,Beginner,9.68,3,IntelliJ,14,Portfolio Website
+S0228,R,Machine Learning,Data Science,Advanced,7.19,4,IntelliJ,5,Online Quiz System
+S0229,C++,NLP,Data Science,Beginner,9.34,6,Jupyter,24,Stock Price Predictor
+S0230,R,Data Analysis,Mobile Apps,Intermediate,8.21,1,VS Code,21,Online Quiz System
+S0231,R,Data Analysis,Software Development,Beginner,8.92,3,VS Code,22,Face Recognition App
+S0232,SQL,Web Development,Software Development,Beginner,7.66,6,VS Code,13,Weather Prediction System
+S0233,Java,Data Analysis,AI,Intermediate,7.98,7,Jupyter,22,Fake Review Detector
+S0234,Java,NLP,Data Science,Intermediate,7.62,5,IntelliJ,5,Weather Prediction System
+S0235,Python,Mobile Dev,Web,Intermediate,6.34,5,IntelliJ,6,Sentiment Analysis Tool
+S0236,R,Machine Learning,AI,Advanced,8.61,1,VS Code,18,Online Quiz System
+S0237,R,Cloud,Mobile Apps,Intermediate,6.71,7,PyCharm,9,Movie Recommendation System
+S0238,Java,Cloud,Cybersecurity,Intermediate,5.6,3,Android Studio,25,Sentiment Analysis Tool
+S0239,JavaScript,Machine Learning,AI,Intermediate,8.28,7,PyCharm,7,Stock Price Predictor
+S0240,C++,Mobile Dev,Web,Advanced,6.26,7,VS Code,9,Weather Prediction System
+S0241,R,Machine Learning,Data Science,Advanced,9.54,6,VS Code,15,Fake Review Detector
+S0242,Python,Mobile Dev,AI,Advanced,9.6,3,Android Studio,6,Chat Application
+S0243,C++,Web Development,Web,Intermediate,9.43,2,IntelliJ,6,Chat Application
+S0244,C++,Data Analysis,Data Science,Intermediate,7.09,4,Android Studio,12,Chat Application
+S0245,R,Cloud,Mobile Apps,Intermediate,5.57,4,PyCharm,24,Expense Tracker
+S0246,SQL,Machine Learning,AI,Advanced,9.49,4,Android Studio,11,Fake Review Detector
+S0247,C++,NLP,Web,Advanced,7.34,3,IntelliJ,15,Fake Review Detector
+S0248,JavaScript,Cloud,Mobile Apps,Intermediate,9.66,1,Jupyter,19,Expense Tracker
+S0249,Java,Web Development,AI,Intermediate,9.64,6,Eclipse,23,Movie Recommendation System
+S0250,JavaScript,Web Development,Data Science,Intermediate,9.17,2,Android Studio,13,Online Quiz System
+S0251,Java,Data Analysis,AI,Advanced,6.77,8,IntelliJ,24,Sentiment Analysis Tool
+S0252,Python,Data Analysis,AI,Advanced,7.16,3,Jupyter,20,Weather Prediction System
+S0253,SQL,Mobile Dev,Software Development,Intermediate,9.16,5,Eclipse,19,Online Quiz System
+S0254,Java,Cloud,Data Science,Intermediate,6.86,1,Eclipse,19,Stock Price Predictor
+S0255,JavaScript,Mobile Dev,Cybersecurity,Intermediate,6.23,7,PyCharm,9,Expense Tracker
+S0256,Java,Mobile Dev,Software Development,Intermediate,7.89,5,Jupyter,13,Face Recognition App
+S0257,SQL,Cloud,Mobile Apps,Beginner,9.53,1,Eclipse,18,Portfolio Website
+S0258,Python,Mobile Dev,Data Science,Beginner,8.49,7,Jupyter,21,Fake Review Detector
+S0259,Java,Cloud,Mobile Apps,Advanced,7.95,4,Jupyter,18,Online Quiz System
+S0260,JavaScript,Machine Learning,Mobile Apps,Intermediate,5.92,8,PyCharm,25,Fake Review Detector
+S0261,SQL,Mobile Dev,Mobile Apps,Beginner,8.14,5,Eclipse,23,Movie Recommendation System
+S0262,JavaScript,Mobile Dev,Web,Intermediate,9.76,6,IntelliJ,15,Chat Application
+S0263,Java,Web Development,Data Science,Advanced,6.1,2,Android Studio,24,Chat Application
+S0264,C++,Cloud,Data Science,Advanced,7.73,7,IntelliJ,22,Portfolio Website
+S0265,SQL,Data Analysis,Software Development,Advanced,9.27,2,Android Studio,22,Weather Prediction System
+S0266,R,Mobile Dev,Mobile Apps,Advanced,8.69,7,PyCharm,21,Stock Price Predictor
+S0267,Python,Web Development,Cybersecurity,Beginner,8.5,4,VS Code,15,Chat Application
+S0268,Python,NLP,AI,Beginner,8.52,8,Eclipse,18,Face Recognition App
+S0269,R,Data Analysis,Data Science,Beginner,7.05,1,Jupyter,17,Sentiment Analysis Tool
+S0270,JavaScript,Mobile Dev,Mobile Apps,Beginner,6.76,1,PyCharm,12,Expense Tracker
+S0271,C++,Web Development,Data Science,Intermediate,8.98,4,Android Studio,18,Stock Price Predictor
+S0272,JavaScript,Data Analysis,AI,Advanced,8.98,6,VS Code,7,Movie Recommendation System
+S0273,JavaScript,Machine Learning,Data Science,Advanced,9.23,6,PyCharm,15,Stock Price Predictor
+S0274,SQL,Data Analysis,Mobile Apps,Beginner,9.43,5,Jupyter,10,Expense Tracker
+S0275,Java,NLP,Data Science,Advanced,7.7,6,Eclipse,16,Movie Recommendation System
+S0276,Python,Web Development,Web,Beginner,7.66,3,VS Code,18,Online Quiz System
+S0277,SQL,Cloud,Software Development,Intermediate,8.93,5,PyCharm,21,Weather Prediction System
+S0278,JavaScript,NLP,AI,Intermediate,8.29,2,Jupyter,24,Online Quiz System
+S0279,SQL,Machine Learning,AI,Beginner,8.52,0,IntelliJ,10,Expense Tracker
+S0280,Java,NLP,Web,Beginner,8.92,5,IntelliJ,16,Online Quiz System
+S0281,C++,Cloud,Cybersecurity,Beginner,9.33,6,Android Studio,13,Expense Tracker
+S0282,SQL,Machine Learning,Web,Advanced,6.95,0,Jupyter,14,Stock Price Predictor
+S0283,R,Web Development,Mobile Apps,Advanced,7.12,2,VS Code,25,Portfolio Website
+S0284,Python,Cloud,Cybersecurity,Beginner,5.9,7,IntelliJ,14,Fake Review Detector
+S0285,C++,Cloud,AI,Intermediate,7.99,8,Eclipse,17,Sentiment Analysis Tool
+S0286,SQL,NLP,Software Development,Advanced,5.65,8,IntelliJ,15,Chat Application
+S0287,JavaScript,Machine Learning,Mobile Apps,Beginner,7.5,0,Android Studio,25,Sentiment Analysis Tool
+S0288,R,Mobile Dev,Mobile Apps,Advanced,7.83,4,Eclipse,17,Face Recognition App
+S0289,Java,Data Analysis,Data Science,Beginner,6.73,4,Jupyter,5,Expense Tracker
+S0290,Java,Cloud,Cybersecurity,Advanced,8.04,3,PyCharm,16,Movie Recommendation System
+S0291,C++,Mobile Dev,Web,Beginner,5.63,4,Android Studio,18,Movie Recommendation System
+S0292,JavaScript,Cloud,Mobile Apps,Intermediate,5.66,7,Jupyter,10,Face Recognition App
+S0293,C++,Machine Learning,Cybersecurity,Beginner,9.04,2,Eclipse,17,Movie Recommendation System
+S0294,R,NLP,Web,Intermediate,7.05,1,Eclipse,8,Chat Application
+S0295,R,NLP,Web,Advanced,6.05,5,PyCharm,22,Fake Review Detector
+S0296,Java,Data Analysis,Software Development,Beginner,7.75,5,PyCharm,20,Online Quiz System
+S0297,Java,Web Development,AI,Advanced,8.81,5,VS Code,12,Weather Prediction System
+S0298,R,Mobile Dev,Mobile Apps,Advanced,6.43,0,Eclipse,22,Face Recognition App
+S0299,Java,Machine Learning,Software Development,Advanced,8.18,0,IntelliJ,5,Expense Tracker
+S0300,SQL,Mobile Dev,Web,Intermediate,5.87,4,Jupyter,10,Face Recognition App
