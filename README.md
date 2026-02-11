@@ -11,7 +11,7 @@ This project is a web application that recommends student projects based on thei
 ## 📂 Project Structure
 
 ```
-Project Recomender/
+Student Project Recommendation Engine
 ├── api.py                 # FastAPI Backend
 ├── app.py                 # (Optional) Original Streamlit version
 ├── train_model.py         # Script to train and save the model
@@ -33,7 +33,7 @@ Project Recomender/
 Navigate to the project root directory:
 
 ```bash
-cd "c:\Users\sskor\OneDrive\Desktop\Project Recomender"
+cd "c:\Users\sskor\OneDrive\Desktop\Student Project Recommendation Engine"
 ```
 
 Install the required Python packages:
