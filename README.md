@@ -2,7 +2,7 @@
 
 This project is a web application that recommends student projects based on their skills, domain interest, and experience level. It features a modern, glassmorphism-styled React frontend and a Python FastAPI backend using a machine learning model.
 
-## 🚀 Tech Stack
+## Tech Stack
 
 - **Backend**: Python, FastAPI, Scikit-learn (for TF-IDF and Cosine Similarity), Pandas
 - **Frontend**: React, Vite, Framer Motion (animations), Lucide React (icons), Axios
