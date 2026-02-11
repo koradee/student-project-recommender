@@ -72,14 +72,14 @@ npm run dev
 ```
 *The frontend will start on `http://localhost:5173` (or similar)*
 
-## 🖥️ Usage
+## Usage
 
 1.  Open your browser and go to the frontend URL (e.g., `http://localhost:5173`).
 2.  Select your **Primary Skill**, **Secondary Skill**, **Domain Interest**, and **Experience Level** from the dropdowns.
 3.  Click **"Find Projects"**.
 4.  The app will display the top 5 recommended projects based on your inputs.
 
-## 📝 Notes
+## Notes
 
 -   **Model**: The recommendation logic uses Cosine Similarity on TF-IDF vectors of the project descriptions/metadata.
 -   **API**: The backend serves at `http://localhost:8080`. Ensure this port is free or update `api.py` and `frontend/src/App.jsx` accordingly.
